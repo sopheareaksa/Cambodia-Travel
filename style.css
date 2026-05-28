@@ -1148,9 +1148,430 @@ hr{
     border-radius: 10px;
 }
 
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 15px;
+        gap: 15px;
+    }
+    .logo {
+        width: 30%;
+        margin-left: 0;
+    }
+    .logo h1 {
+        font-size: 22px;
+    }
+    .menu {
+        width: 50%;
+        gap: 15px;
+        padding: 0 10px;
+    }
+    .menu a {
+        font-size: 13px;
+    }
+    .booking {
+        width: 20%;
+        gap: 8px;
+        margin-right: 0;
+    }
+    .booking button {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+    .txt span {
+        font-size: 42px;
+    }
+    .box {
+        width: 70%;
+    }
+    .section1 {
+        padding: 30px;
+        height: auto;
+    }
+    .card {
+        height: auto;
+        flex-wrap: wrap;
+    }
+    .card1 {
+        width: 45%;
+        height: 350px;
+    }
+    .card1:last-child {
+        width: 100%;
+        height: 300px;
+    }
+    .tour-card {
+        padding: 20px;
+        gap: 20px;
+    }
+    .responsibility {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+    .box1 {
+        width: 45%;
+        height: auto;
+    }
+    .destination-cards {
+        height: auto;
+        flex-wrap: wrap;
+    }
+    .card2 {
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .card3 {
+        width: 45%;
+        height: 300px;
+    }
+    .card4 {
+        width: 45%;
+        height: 300px;
+    }
+    .about2 {
+        height: auto;
+        flex-direction: column;
+    }
+    .b-about1, .b-about2 {
+        width: 100%;
+        height: auto;
+    }
+    .desc-abt1-1, .desc-abt2-1 {
+        height: auto;
+        padding: 20px;
+    }
+    .desc-abt1-2, .desc-abt2-2 {
+        height: auto;
+        padding: 20px;
+    }
+    .service2 {
+        height: auto;
+        flex-direction: column;
+    }
+    .service2-img, .service2-desc {
+        width: 100%;
+        height: auto;
+    }
+    .latest {
+        height: auto;
+        padding-bottom: 40px;
+    }
+    .latest-card {
+        flex-direction: column;
+        height: auto;
+    }
+    .main-latest, .img-latest {
+        width: 100%;
+        height: auto;
+    }
+    .latest-main {
+        margin-left: 0;
+        width: 100%;
+        height: auto;
+    }
+    .latest-txt {
+        margin-left: 0;
+        width: 100%;
+    }
+    .img1-latest {
+        height: auto;
+    }
+    .experience {
+        height: auto;
+        padding: 20px;
+    }
+    .exp-img {
+        width: 100%;
+    }
+    .forms {
+        height: auto;
+        flex-direction: column;
+    }
+    .address, .form {
+        width: 100%;
+        margin-left: 0;
+    }
+    .footer {
+        height: auto;
+        flex-wrap: wrap;
+    }
+    .follow, .contact-us, .feedback {
+        width: 45%;
+        height: auto;
+    }
+    .feedback {
+        width: 100%;
+    }
+    footer {
+        height: auto;
+        margin-top: 50px;
+    }
+    .bg-contact h1, .bg-destination h1, .bg-about h1 {
+        font-size: 36px;
+        text-align: center;
+        padding: 0 20px;
+    }
+    .bg-contact h2, .bg-destination h2, .bg-about h2 {
+        font-size: 18px;
+        text-align: center;
+        padding: 0 20px;
+    }
+}
 
-
-
-
-
-
+/* Phone Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+        gap: 15px;
+    }
+    .logo {
+        width: 100%;
+        justify-content: center;
+        margin-left: 0;
+    }
+    .logo h1 {
+        font-size: 24px;
+    }
+    .menu {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0;
+    }
+    .menu a {
+        font-size: 14px;
+    }
+    .booking {
+        width: 100%;
+        margin-right: 0;
+        justify-content: center;
+    }
+    .booking input {
+        width: 50%;
+    }
+    .background {
+        height: auto;
+        padding-bottom: 40px;
+    }
+    .txt {
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+    }
+    .txt span {
+        font-size: 28px;
+    }
+    .welcome-txt h1 {
+        padding-bottom: 30px;
+    }
+    .box {
+        width: 90%;
+    }
+    .box input {
+        width: 55%;
+    }
+    .box button {
+        width: 30%;
+    }
+    .section1 {
+        padding: 20px;
+        height: auto;
+    }
+    .title1 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .card {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    .card1 {
+        width: 100%;
+        height: 280px;
+    }
+    .card1:last-child {
+        width: 100%;
+    }
+    .card1 .txt {
+        left: 10%;
+    }
+    .tour-card {
+        padding: 10px;
+        gap: 20px;
+    }
+    .section3 {
+        height: auto;
+        padding: 20px 0;
+    }
+    .section3 h2 {
+        font-size: 18px;
+    }
+    .safe {
+        font-size: 18px;
+        text-align: center;
+        padding: 20px;
+    }
+    .responsibility {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+    .box1 {
+        width: 100%;
+        height: auto;
+    }
+    .destination-cards {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    .card2 {
+        flex-direction: column;
+        height: auto;
+    }
+    .card3, .card4 {
+        width: 100%;
+        height: 280px;
+    }
+    .about1 h2 {
+        margin-left: 0;
+        text-align: center;
+    }
+    .about2 {
+        flex-direction: column;
+        height: auto;
+    }
+    .b-about1, .b-about2 {
+        width: 100%;
+        height: auto;
+    }
+    .desc-abt1-1, .desc-abt2-1 {
+        padding: 20px;
+        height: auto;
+        gap: 15px;
+    }
+    .desc-abt1-2, .desc-abt2-2 {
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .desc-abt1-2 .img-abt, .desc-abt2-2 .img-abt {
+        width: 80%;
+        height: 200px;
+    }
+    .desc-abt1-2 .rate-abt1, .desc-abt2-2 .rate-abt2 {
+        width: 80%;
+        height: 150px;
+    }
+    .service1 h2 {
+        margin-left: 0;
+        text-align: center;
+        padding: 20px;
+    }
+    .service2 {
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+    }
+    .service2-img, .service2-desc {
+        width: 100%;
+        height: auto;
+    }
+    .service2-title h1 {
+        text-align: center;
+        padding-right: 0;
+    }
+    .latest {
+        height: auto;
+        padding-bottom: 40px;
+    }
+    .latest-title {
+        padding: 20px;
+        height: auto;
+    }
+    .latest-card {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    .main-latest, .img-latest {
+        width: 100%;
+        height: auto;
+    }
+    .latest-main {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+        padding: 10px;
+    }
+    .latest-txt {
+        width: 100%;
+        margin-left: 0;
+        padding: 10px 20px;
+    }
+    .img1-latest {
+        flex-direction: column;
+        height: auto;
+    }
+    .smallimg1 {
+        width: 100%;
+        height: 200px;
+        padding: 5px 0;
+    }
+    .small-latest-txt {
+        width: 100%;
+        padding: 10px;
+    }
+    .experience {
+        height: auto;
+        margin-top: 30px;
+    }
+    .exp-img {
+        width: 100%;
+        height: 250px;
+    }
+    .forms {
+        flex-direction: column;
+        height: auto;
+    }
+    .address, .form {
+        width: 100%;
+        margin-left: 0;
+        padding: 15px;
+    }
+    .location {
+        padding-left: 10px;
+        gap: 15px;
+    }
+    .Box {
+        width: 100%;
+        padding: 20px;
+    }
+    .bg-contact h1, .bg-destination h1, .bg-about h1 {
+        font-size: 28px;
+    }
+    .bg-contact h2, .bg-destination h2, .bg-about h2 {
+        font-size: 16px;
+    }
+    footer {
+        height: auto;
+        margin-top: 40px;
+    }
+    .footer {
+        flex-direction: column;
+        height: auto;
+    }
+    .follow, .contact-us, .feedback {
+        width: 100%;
+        padding: 20px;
+    }
+    .social-icons {
+        margin-right: 0;
+        align-items: center;
+    }
+}
