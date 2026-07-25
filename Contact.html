@@ -86,7 +86,7 @@
                         <input type="tel" id="phone" placeholder="បញ្ចូលទូរសព្ទរបស់អ្នក">
                     </div>
                     <div class="btn5">
-                        <button class="btnssss">ផ្ញើសារ</button>
+                        <button type="button" class="btnssss" id="btn">ផ្ញើសារ</button>
                     </div>
                 </div>
             </div>
@@ -123,4 +123,67 @@
     </footer>
        
 </body>
+<script>
+    // SECURITY NOTE: This token is visible to anyone who opens the page.
+    // For production, move the Telegram call to a backend proxy to keep the token secret.
+    const BOT_TOKEN = '8987532573:AAGRkQ1-Jkne7-i5htVXhN0Tmx1DjtFAoBI';
+    const CHAT_ID = '1237039934';
+    const sendName = document.getElementById('name');
+    const sendEmail = document.getElementById('email');
+    const sendPhone = document.getElementById('phone');
+    const sendBtn = document.getElementById('btn');
+
+    async function sendToTelegram(){
+        const name = sendName.value.trim();
+        const email = sendEmail.value.trim();
+        const number = sendPhone.value.trim();
+
+        if(!name || !email || !number){
+            alert('សូមបំពេញព័ត៌មានទាំងអស់ជាមុនសិន');
+            return;
+        }
+
+        const message = `
+📩 សារទំនាក់ទំនងថ្មី:
+👤 ឈ្មោះ: ${name}
+📧 អ៊ីម៉ែល: ${email}
+📱 ទូរសព្ទ: ${number}
+        `.trim();
+
+        sendBtn.disabled = true;
+        sendBtn.textContent = 'កំពុងផ្ញើ...';
+
+        try{
+            const response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    chat_id: CHAT_ID,
+                    text: message
+                })
+            });
+
+            const data = await response.json();
+
+            if(data.ok){
+                alert('សាររបស់អ្នកត្រូវបានផ្ញើដោយជោគជ័យ!');
+                sendName.value = '';
+                sendEmail.value = '';
+                sendPhone.value = '';
+            } else {
+                alert('មានបញ្ហាក្នុងការផ្ញើសារ។ សូមព្យាយាមម្តងទៀត។');
+            }
+        } catch(error){
+            console.error('Error sending message:', error);
+            alert('មានបញ្ហាក្នុងការភ្ជាប់ទៅ Telegram។');
+        } finally {
+            sendBtn.disabled = false;
+            sendBtn.textContent = 'ផ្ញើសារ';
+        }
+    }
+
+    sendBtn.addEventListener('click', sendToTelegram);
+</script>
 </html>
